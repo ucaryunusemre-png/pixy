@@ -1,9 +1,9 @@
 {
 	"min_version": 6,
-	"latest_version": 12,
-	"latest_version_name": "1.0.10",
+	"latest_version": 13,
+	"latest_version_name": "1.0.11",
 	"force_update": false,
 	"store_url": "https://play.google.com/store/apps/details?id=com.jellypuzzle.pixy",
-	"message_tr": "JELICO 1.0.10 yayınlandı! Daha dengeli reklam deneyimi, isteğe bağlı hatırlatma bildirimleri ve iyileştirmeler için güncelleyebilirsin.",
-	"message_en": "JELICO 1.0.10 is out! Update for smoother ad pacing, optional play reminders, and polish improvements."
+	"message_tr": "JELICO 1.0.11 kış sürümü yayınlandı! Jelico'nun yeni kış atkısı ve beresi, kar yağışı, 3 zorluklu Günlük Mücadele, günlük seri ödülleri ve canlı lig iyileştirmeleri eklendi.",
+	"message_en": "JELICO 1.0.11 winter update is out! Added Jelico's cozy winter beanie & scarf, snow atmosphere, 3-tier Daily Challenges, daily streak rewards, and league improvements."
 }
