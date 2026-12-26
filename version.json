@@ -1,9 +1,9 @@
 {
 	"min_version": 6,
-	"latest_version": 13,
-	"latest_version_name": "1.0.11",
+	"latest_version": 14,
+	"latest_version_name": "1.0.12",
 	"force_update": false,
 	"store_url": "https://play.google.com/store/apps/details?id=com.jellypuzzle.pixy",
-	"message_tr": "JELICO 1.0.11 kış sürümü yayınlandı! Jelico'nun yeni kış atkısı ve beresi, kar yağışı, 3 zorluklu Günlük Mücadele, günlük seri ödülleri ve canlı lig iyileştirmeleri eklendi.",
-	"message_en": "JELICO 1.0.11 winter update is out! Added Jelico's cozy winter beanie & scarf, snow atmosphere, 3-tier Daily Challenges, daily streak rewards, and league improvements."
+	"message_tr": "JELICO 1.0.12 yayınlandı! Yeni 3×3 Bomba Pikseli, Mini Jöle Sürüsü, yenilenen Temiz Kart Kombo sistemi, her başarımda +1 Joker Parçası ödülü ve daha akıcı başlangıç bölümleri eklendi.",
+	"message_en": "JELICO 1.0.12 is out! Added the new 3×3 Bomb Pixel, Mini Jelly Swarm, revamped Clean Card Combo system, +1 Joker Shard reward for every achievement, and a smoother early-level curve."
 }
