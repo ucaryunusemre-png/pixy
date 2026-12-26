@@ -1,9 +1,9 @@
 {
 	"min_version": 6,
-	"latest_version": 14,
-	"latest_version_name": "1.0.12",
+	"latest_version": 15,
+	"latest_version_name": "1.0.13",
 	"force_update": false,
 	"store_url": "https://play.google.com/store/apps/details?id=com.jellypuzzle.pixy",
-	"message_tr": "JELICO 1.0.12 yayınlandı! Yeni 3×3 Bomba Pikseli, Mini Jöle Sürüsü, yenilenen Temiz Kart Kombo sistemi, her başarımda +1 Joker Parçası ödülü ve daha akıcı başlangıç bölümleri eklendi.",
-	"message_en": "JELICO 1.0.12 is out! Added the new 3×3 Bomb Pixel, Mini Jelly Swarm, revamped Clean Card Combo system, +1 Joker Shard reward for every achievement, and a smoother early-level curve."
+	"message_tr": "JELICO 1.0.13 yayınlandı! Gerçek sesleriyle Büyülü Jöle Orman Ordusu, piksel taşıyan minikler, ışınlı UFO, köstebek, korna çalan kamyonet, daha canlı Jelico mimikleri ve Otomatik Gökkuşağı Finali eklendi!",
+	"message_en": "JELICO 1.0.13 is out! Featuring the Magical Jelly Jungle Army with real animal sounds, pixel-carrying critters, beaming UFO, playful mole, honking pickup truck, livelier Jelico expressions, and the Auto Rainbow Finale!"
 }
