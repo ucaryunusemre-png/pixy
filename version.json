@@ -1,9 +1,9 @@
 {
 	"min_version": 6,
-	"latest_version": 16,
-	"latest_version_name": "1.0.14",
+	"latest_version": 17,
+	"latest_version_name": "1.0.15",
 	"force_update": false,
 	"store_url": "https://play.google.com/store/apps/details?id=com.jellypuzzle.pixy",
-	"message_tr": "JELICO 1.0.14 yayınlandı! Seçmeli 4 görselli Yılbaşı Gecesi Özel Bölümü, Kutup Ekspresi buharlı treni ve minik işçileri, Noel Baba kızağı, SkiFree Yeti, Kutup Ayısı, renk dilenen Jöle Kedi, kemiren Jöle Fare, komik Renk Hırsızı kovalamacası ve yepyeni karikatür-jöle tarzı eklendi!",
-	"message_en": "JELICO 1.0.14 is out! Featuring the New Year's Eve Special Mode with 4 selectable artworks, Polar Express steam train & mini workers, Santa's sleigh, SkiFree Yeti, Polar Bear, interactive begging Jelly Cat, nibbling Jelly Mouse, hilarious Color Heist chase, and a brand-new unified cartoon-jelly style!"
+	"message_tr": "JELICO 1.0.15 yayınlandı! 16 yepyeni mahalle ve sokak komedisi senaryosu (Maraş dondurmacısı, martı simit kapma, halay dansı, çaycı kazası, kaçan karpuz, güvercin sürüsü, mahalle ve kedi kavgası, balkondan su dökme ve daha fazlası!), yeni ses efektleri, iyileştirilmiş puanlama ve başarım dengesi eklendi!",
+	"message_en": "JELICO 1.0.15 is out! Featuring 16 brand-new neighborhood & street comedy scenarios (ice cream prank, seagull snatch, halay dance, tea waiter spill, runaway watermelon, pigeon frenzy, cat fight, balcony splash & more!), new sound effects, and refined scoring & achievement balance!"
 }
